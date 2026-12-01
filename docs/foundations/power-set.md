@@ -1,3 +1,6 @@
+---
+permalink: "/power_set.html"
+---
 # Exploring the Power of Python's Power Set Function: Applications in Optimization, Machine Learning, and More
 The power_set function generates all possible subsets of a given set, making it a powerful tool across many disciplines. This blog explores its utility in combinatorial optimization, feature selection in machine learning, logic and circuit design, and optimization using practical Python examples.
 

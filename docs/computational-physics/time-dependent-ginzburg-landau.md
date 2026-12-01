@@ -1,3 +1,6 @@
+---
+permalink: "/Time-Dependent_Ginzburg-Landau.html"
+---
 # 1. Introduction
 
 Superconductors in an external magnetic field exhibit macroscopic quantum phenomena, including magnetic flux quantization and vortex formation. To simulate these effects, one can use the Time-Dependent Ginzburg-Landau (TDGL) equations—a phenomenological PDE system describing how the superconducting order parameter evolves in space and time when magnetic fields and thermal effects are present.

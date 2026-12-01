@@ -1,3 +1,6 @@
+---
+permalink: "/Computational_Thinking.html"
+---
 # Computational Thinking
 ## Introduction
 Computational Thinking (CT) is an approach to problem-solving rooted in computer science, focusing on breaking down complex problems, identifying patterns, abstracting key elements, and formulating step-by-step solutions that can be executed by a computer. This framework can be applied to many domains, ranging from science and engineering to social sciences and data analysis. In this blog, we provide a detailed mathematical exploration of CT, demonstrating its power through concrete examples.

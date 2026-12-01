@@ -1,3 +1,6 @@
+---
+permalink: "/minimum.html"
+---
 
 # Principle of Least (Stationary) Action
 

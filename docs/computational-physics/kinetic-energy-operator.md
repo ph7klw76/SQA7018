@@ -1,3 +1,6 @@
+---
+permalink: "/Kinetic_Energy_Operator.html"
+---
 # The Kinetic Energy Operator in Quantum Mechanics
 
 The kinetic energy operator in quantum mechanics is a crucial part of the Hamiltonian operator, representing the kinetic energy of a particle. Here's a detailed breakdown of its role and how the mathematics translates into the code:

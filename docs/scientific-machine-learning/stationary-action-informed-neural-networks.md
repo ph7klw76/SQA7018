@@ -1,3 +1,6 @@
+---
+permalink: "/Physics_informed.html"
+---
 # Principle of Least (Stationary) Action-Informed Neural Networks
 
 ## 1. Introduction

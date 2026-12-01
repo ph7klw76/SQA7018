@@ -1,3 +1,6 @@
+---
+permalink: "/Problem1.html"
+---
 # Real-World Problem Scenario
 
 You’re operating a drone-based delivery system. A small package must be launched from ground level ($y = 0$) and land exactly on a platform 200 m away (also at $y = 0$). The drone always gives the package an initial speed of 70 m/s, but the package experiences quadratic air drag (i.e., drag $\propto v^2$).

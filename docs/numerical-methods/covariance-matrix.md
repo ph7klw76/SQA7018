@@ -1,3 +1,6 @@
+---
+permalink: "/Covariance_Matrix.html"
+---
 # Covariance Matrix and Correlation Matrix: A Mathematical Explanation
 
 ## Introduction

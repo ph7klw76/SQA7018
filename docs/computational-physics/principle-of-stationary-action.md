@@ -1,3 +1,6 @@
+---
+permalink: "/least_action.html"
+---
 # The Principle of Least Action: A Universal Tool in Physics
 
 The Principle of Least Action (PLA), also known as the Principle of Stationary Action, is a cornerstone of theoretical physics. It provides a unifying framework for understanding and deriving the dynamics of physical systems. Formulated rigorously in the context of Lagrangian mechanics, the principle asserts that the path taken by a system between two states minimizes (or makes stationary) the action $S$, which is the integral of the Lagrangian $L$ over time:

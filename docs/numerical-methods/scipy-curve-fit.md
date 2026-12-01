@@ -1,3 +1,6 @@
+---
+permalink: "/SciPy's_curve_fit.html"
+---
 # How SciPy's `curve_fit` Implements Nonlinear Least Squares Fitting
 
 `curve_fit` in `SciPy` is a powerful function that implements nonlinear least squares fitting, commonly using the **Levenberg-Marquardt** algorithm by default. Here's a detailed breakdown of how `curve_fit` works, following the nonlinear least squares process described earlier.

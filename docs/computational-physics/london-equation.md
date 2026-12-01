@@ -1,3 +1,6 @@
+---
+permalink: "/London_equation.html"
+---
 # Illustrative Example: Solving a 2D Version of the London Equation
 
 Below is an illustrative (and somewhat simplified) example of how you might solve a 2D version of the London equation:

@@ -1,3 +1,6 @@
+---
+permalink: "/Uncertainty_Gradients_Scientific_Parameter_Extraction.html"
+---
 ## The Importance of Understanding Uncertainty and Gradients in Scientific Parameter Extraction: A Modern Approach with SciPy
 
 In physical sciences and engineering, one of the fundamental skills undergraduate students must master is the extraction of parameters from experimental data. This process often involves calculating **gradients** and **uncertainties**, which are essential in determining how changes in input variables affect the results and in quantifying the reliability of those results. For generations, students have used tools like **Excel** to perform such tasks, especially when linearizing complex equations. However, the process becomes significantly more challenging when dealing with **nonlinear equations** or when trying to estimate multiple parameters simultaneously.

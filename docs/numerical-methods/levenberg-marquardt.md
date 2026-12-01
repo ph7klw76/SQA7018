@@ -1,3 +1,6 @@
+---
+permalink: "/Levenberg-Marquardt.html"
+---
 # Understanding the Levenberg-Marquardt Algorithm
 
 ## Introduction

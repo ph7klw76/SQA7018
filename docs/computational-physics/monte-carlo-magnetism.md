@@ -1,3 +1,6 @@
+---
+permalink: "/Magentic_modeling.html"
+---
 # Understanding Spin Systems: Modeling Magnetic Interactions with Monte Carlo Simulations
 
 Magnetic materials exhibit fascinating phenomena at the microscopic scale, driven by interactions between spins—the quantum mechanical analog of classical magnetic moments. In this blog, we will delve into a Monte Carlo simulation framework for modeling spin interactions on a discrete lattice, focusing on the following energy contributions:

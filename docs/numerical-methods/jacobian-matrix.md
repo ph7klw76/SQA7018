@@ -1,3 +1,6 @@
+---
+permalink: "/Jacobian_Matrix.html"
+---
 # Understanding the Jacobian Matrix: A Key Concept in Multivariable Calculus
 
 ## Introduction
